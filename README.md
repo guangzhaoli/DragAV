@@ -20,6 +20,7 @@ Xiufeng&nbsp;Song<sup>1</sup>&nbsp;· Yunan&nbsp;Ding<sup>3</sup>&nbsp;· Chaoya
   <a href="https://drag-av.github.io/"><img src="https://img.shields.io/badge/Project-Page-2EA44F.svg" alt="Project Page"></a>
   <a href="https://huggingface.co/guangzhaoli/DragAV"><img src="https://img.shields.io/badge/%F0%9F%A4%97-DragAV_ckpt-F4C430.svg" alt="🤗 DragAV ckpt"></a>
   <a href="https://huggingface.co/datasets/guangzhaoli/DragAV-500K"><img src="https://img.shields.io/badge/%F0%9F%A4%97-DragAV--500K-F98132.svg" alt="🤗 DragAV-500K"></a>
+  <a href="https://huggingface.co/datasets/guangzhaoli/DragAV-500K/tree/main/bench"><img src="https://img.shields.io/badge/%F0%9F%A4%97-DragAV--Bench-0969DA.svg" alt="🤗 DragAV-Bench"></a>
   <a href="https://drag-av.github.io/#film"><img src="https://img.shields.io/badge/Method-Video-D94240.svg" alt="Method Video"></a>
   <a href="examples/demo/README.md"><img src="https://img.shields.io/badge/Demos-11-8957E5.svg" alt="11 Demos"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code-Apache_2.0-087CC1.svg" alt="Code License"></a>
