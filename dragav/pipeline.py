@@ -81,7 +81,7 @@ class Conditioner:
 
 
 def read_config(adapter):
-    spec = json.loads((adapter / "adapter_config.json").read_text())
+    spec = json.loads((adapter / "config.json").read_text())
     if spec["format_version"] != 2 or spec["base_component"] != "FL2VA":
         raise ValueError("Expected the DragAV v2 inference configuration for FL2VA")
     control = spec["control_representation_config"]

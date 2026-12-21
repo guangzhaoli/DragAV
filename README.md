@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://drag-av.github.io/">Project Page</a> ·
+  <a href="https://huggingface.co/guangzhaoli/DragAV">DragAV ckpt</a> ·
   <a href="examples/demo/README.md">Demo Gallery</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#checkpoints">Checkpoints</a> ·
@@ -39,7 +40,12 @@ uv sync
 ## ⏬ Checkpoints
 
 - **[MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3)** — Place the complete `FL2VA` folder, including `model_index.json`, under `weights/MiniMax-H3/`.
-- **DragAV** — Place the Step 3000 adapter files (`DragAV.safetensors` and `adapter_config.json`) in `weights/DragAV/`. Use the matching v2 inference configuration. The adapter weights are not included in this repository.
+- **[DragAV ckpt](https://huggingface.co/guangzhaoli/DragAV)** — Download the adapter and its configuration from the repository root.
+
+```bash
+uv run hf download guangzhaoli/DragAV config.json DragAV.safetensors SHA256SUMS --local-dir weights/DragAV
+(cd weights/DragAV && sha256sum -c SHA256SUMS)
+```
 
 <a id="inference"></a>
 ## 🎥 Inference

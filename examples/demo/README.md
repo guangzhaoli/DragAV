@@ -1,8 +1,8 @@
 # Demo gallery
 
-Run `bash infer_demo.sh --id snd_basketball` from the repository root. Supply multiple IDs after `--id` to select several demos, or omit it to run all 11 with the step 3000 adapter.
+Run `bash infer_demo.sh --id snd_basketball` from the repository root. Supply multiple IDs after `--id` to select several demos, or omit it to run all 11 with the [DragAV ckpt](https://huggingface.co/guangzhaoli/DragAV).
 
-The [project page](https://drag-av.github.io/#examples) plays the generated videos alongside the input trajectories. The golf preview uses Step 3000 and the other previews use Step 600. New outputs may differ.
+The [project page](https://drag-av.github.io/#examples) plays the generated videos alongside the input trajectories. Some previews come from earlier checkpoints, so new outputs may differ.
 
 | ID | First frame | Preview | Points |
 | --- | --- | --- | ---: |
