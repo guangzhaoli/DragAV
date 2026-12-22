@@ -17,6 +17,7 @@ Xiufeng&nbsp;Song<sup>1</sup>&nbsp;· Yunan&nbsp;Ding<sup>3</sup>&nbsp;· Chaoya
 <sup>∗ Corresponding author</sup>
 
 <p>
+  <a href="https://arxiv.org/abs/2612.34078"><img src="https://img.shields.io/badge/arXiv-2612.34078-B31B1B.svg" alt="arXiv 2612.34078"></a>
   <a href="https://drag-av.github.io/"><img src="https://img.shields.io/badge/Project-Page-2EA44F.svg" alt="Project Page"></a>
   <a href="https://huggingface.co/guangzhaoli/DragAV"><img src="https://img.shields.io/badge/%F0%9F%A4%97-DragAV_ckpt-F4C430.svg" alt="🤗 DragAV ckpt"></a>
   <a href="https://huggingface.co/datasets/guangzhaoli/DragAV-500K"><img src="https://img.shields.io/badge/%F0%9F%A4%97-DragAV--500K-F98132.svg" alt="🤗 DragAV-500K"></a>
@@ -89,10 +90,14 @@ Find your videos in `results/demo/`. Each MP4 contains 124 frames at 704 × 384 
 
 ```bibtex
 @misc{li2026dragav,
-  title  = {{DragAV}: Motion-Controllable Joint Audio-Video Generation},
-  author = {Guangzhao Li and Jiaming Wang and Huayu Zheng and Qingyan Wei and
-            Xiufeng Song and Yunan Ding and Chaoyang Zhang and Xiaohong Liu},
-  year   = {2026}
+  title         = {{DragAV}: Motion-Controllable Joint Audio-Video Generation},
+  author        = {Guangzhao Li and Jiaming Wang and Huayu Zheng and Qingyan Wei and
+                   Xiufeng Song and Yunan Ding and Chaoyang Zhang and Xiaohong Liu},
+  year          = {2026},
+  eprint        = {2612.34078},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.34078}
 }
 ```
 
